@@ -331,4 +331,6 @@ If you use ScispaCy in your research, please cite [ScispaCy: Fast and Robust Mod
 
 ScispaCy is an open-source project developed by [the Allen Institute for Artificial Intelligence (AI2)](http://www.allenai.org).
 AI2 is a non-profit institute with the mission to contribute to humanity through high-impact AI research and engineering.
+## Related MCP resources
 
+- [Europe PMC Life Sciences MCP](https://mcpstamp.com/free-servers/europepmc-life-sciences-mcp/) supports zero-key full-text and abstract searches across Europe PMC biomedical literature for MCP research agents.
